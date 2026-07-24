@@ -1,0 +1,6 @@
+{
+  "name": "LRC Maker",
+  "description": "Mobile-first PWA for creating Poweramp-compatible .lrc lyric timestamp files with local audio or manual timer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

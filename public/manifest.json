@@ -1,0 +1,22 @@
+{
+  "short_name": "LRC Maker",
+  "name": "LRC Maker - Poweramp Lyric Creator",
+  "icons": [
+    {
+      "src": "pwa-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "pwa-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#09090b",
+  "theme_color": "#22c55e",
+  "display": "standalone",
+  "orientation": "portrait",
+  "description": "Mobile-first PWA for creating Poweramp-compatible .lrc lyric timestamp files."
+}
